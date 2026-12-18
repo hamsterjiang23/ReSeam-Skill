@@ -2,11 +2,13 @@
 
 [中文](README.zh-CN.md) · **[Download the Agent Skill](https://github.com/hamsterjiang23/ReSeam-Skill/releases/download/v0.1.0/reseam-v0.1.0.zip)** · [Checksums](https://github.com/hamsterjiang23/ReSeam-Skill/releases/download/v0.1.0/SHA256SUMS.txt) · [Setup guide](skills/reseam/references/setup.md)
 
-Ask your AI assistant to **fix stretched UVs, reuse matching parts and rebake a texture**. Compare the result with the original model before you keep it.
+**Turn fragmented UVs on AI-generated 3D models into clean, editable layouts.** ReSeam is an Agent Skill that lets your assistant unwrap a model by part, pack the UV islands and rebake the textures.
 
-![A textured blue dragon with before and after head distortion maps and UV layouts](docs/images/dragon.png)
+![Tripo's original 121 UV islands and ReSeam's 18 islands on a blue dragon. Gold marks the head, blue the body and tail, purple the legs and green the wings.](docs/images/dragon.png)
 
-*Same dragon, same geometry. A local Foil unwrap reduced stretching around the head. Warmer colors show higher distortion. The number of islands stayed the same. The dragon is shown with permission and is not included.*
+**Follow the gold.** The dragon’s head spanned 59 UV islands in the original Tripo model. Now the head forms one island, the body and tail form another, and each leg has its own.
+
+We also removed isolated faces and mirrored parts of the wings. Matching wing surfaces share texture space, so the 18 islands occupy 11 distinct regions of the atlas. The dragon is shown with permission. Try the original robot included in the download.
 
 ## Try it with your assistant
 
@@ -40,7 +42,7 @@ Relay is an [original sample](skills/reseam/examples/relay.glb). The [demo](src/
 
 Start with a copy of a textured GLB. Keep external textures and material files beside the model. Tell your assistant which details must stay unique.
 
-> Organize the UVs on `robot.glb`. Keep the geometry, lettering and one-sided scratches. Try sharing matching panels. Show the checker and texture from the same views before and after. Save the new model separately and flag anything you could not verify.
+> Clean up the UVs on my AI-generated `creature.glb`. Show me the original UVs, then organize them by head, torso, legs and wings. Try to keep the face on one island. Preserve the eyes, one-sided markings and geometry. Rebake the textures and compare matching views. Save a separate model and flag anything you could not verify.
 
 - **Inspect** seams, UV overlap, stretch and texture density. Repair selected parts and keep a fallback.
 - **Rebuild** the atlas. Share compatible surfaces only after checking correspondence. Rebake after every layout change.
