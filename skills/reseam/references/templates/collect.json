@@ -1,0 +1,9 @@
+{
+  "snapshot": "/absolute/path/to/snapshot.json",
+  "state_hash": "REPLACE_WITH_CURRENT_HASH",
+  "model": "/absolute/path/to/asset.glb",
+  "export_manifest": "/absolute/path/to/export.json",
+  "parts": "/absolute/path/to/parts.json",
+  "review": "/absolute/path/to/review.json",
+  "bake": "/absolute/path/to/bake.json"
+}

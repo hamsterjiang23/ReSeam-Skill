@@ -1,0 +1,12 @@
+{
+  "snapshot": "/absolute/path/to/snapshot.json",
+  "state_hash": "REPLACE_WITH_CURRENT_HASH",
+  "stage": "prepare",
+  "resolution": 1024,
+  "packing_backend": "rectangles",
+  "profile": {
+    "gap_pixels": 16,
+    "border_pixels": 8
+  },
+  "padding_pixels": 8
+}

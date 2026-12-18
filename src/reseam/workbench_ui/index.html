@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#edece5">
+  <title>ReSeam · UV 工作台</title>
+  <link rel="stylesheet" href="/app.css">
+  <script type="module" src="/model-viewer.min.js"></script>
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <header class="masthead">
+    <a href="/" class="brand"><span class="brand-mark" aria-hidden="true"></span>ReSeam</a>
+    <span class="brand-caption">UV 工作台</span>
+    <span class="local"><i></i> 本机</span>
+  </header>
+  <div class="workspace">
+    <aside class="sidebar">
+      <button id="new-job" class="primary">＋ 新建整理</button>
+      <h2>任务</h2>
+      <nav id="jobs" aria-label="任务列表"></nav>
+    </aside>
+    <main>
+      <div id="notice" class="notice" role="alert" hidden></div>
+      <section id="create" aria-labelledby="create-title">
+        <h1 id="create-title">新建 UV 整理</h1>
+        <p class="lede">上传模型和配套素材，交给后台处理。</p>
+        <form id="create-form">
+          <div class="drop" id="drop">
+            <div class="drop-icon" aria-hidden="true">↥</div>
+            <label for="files" class="drop-label">选择或拖入文件</label>
+            <input type="file" id="files" multiple>
+            <p>GLB、FBX、OBJ、STL、PLY、BLEND 等。外置贴图、MTL 和 BIN 可一并上传。</p>
+          </div>
+          <div id="selection" class="selection" hidden>
+            <label for="model">主模型</label>
+            <select id="model"></select>
+            <ul id="file-list"></ul>
+          </div>
+          <label class="field-label" for="objective">整理要求</label>
+          <textarea id="objective" rows="4" maxlength="4000" placeholder="例如：尽量复用左右对称部件，保留眼睛和爪子的细节，输出模型和贴图。"></textarea>
+          <div class="form-actions">
+            <button class="primary" type="submit" id="submit">开始整理 <span aria-hidden="true">↗</span></button>
+            <span id="upload-status" role="status"></span>
+          </div>
+        </form>
+      </section>
+      <section id="detail" hidden aria-labelledby="job-title">
+        <div class="job-heading">
+          <div>
+            <h1 id="job-title"></h1>
+            <p id="job-objective" class="lede"></p>
+          </div>
+          <div class="job-controls">
+            <label for="versions">结果版本</label>
+            <select id="versions"></select>
+            <span id="state" class="status"></span>
+          </div>
+        </div>
+        <div class="preview">
+          <div class="preview-bar">
+            <div id="tabs" class="tabs" role="group" aria-label="预览方式">
+              <button type="button" data-tab="model" aria-pressed="true">材质渲染</button>
+              <button type="button" data-tab="uv" aria-pressed="false">UV 布局</button>
+              <button type="button" data-tab="texture" aria-pressed="false">贴图对照</button>
+            </div>
+            <label id="channel-control" hidden>贴图通道 <select id="texture-channel"></select></label>
+            <span id="scope"></span>
+          </div>
+          <div id="preview-panes" class="preview-panes"></div>
+        </div>
+        <div class="delivery">
+          <section class="report" id="report" hidden aria-labelledby="report-title">
+            <header>
+              <h2 id="report-title">制作整理报告</h2>
+              <div id="downloads" class="downloads"></div>
+            </header>
+            <dl id="metrics" class="metrics"></dl>
+            <p id="operations"></p>
+            <p id="agent-notes"></p>
+          </section>
+          <section class="progress" aria-labelledby="progress-title">
+            <header>
+              <h2 id="progress-title">处理记录</h2>
+              <span id="stage"></span>
+            </header>
+            <p id="task-error" role="alert" hidden></p>
+            <ol id="timeline"></ol>
+          </section>
+        </div>
+        <form id="continue-form" class="continue" hidden>
+          <label for="followup">从当前版本继续整理</label>
+          <div>
+            <textarea id="followup" rows="2" maxlength="4000" required placeholder="例如：保留当前共享，单独调整左翼。"></textarea>
+            <button class="primary" type="submit">继续整理 <span aria-hidden="true">↗</span></button>
+          </div>
+        </form>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

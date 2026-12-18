@@ -1,0 +1,7 @@
+{
+  "name": "reseam-workbench-preview",
+  "private": true,
+  "dependencies": {
+    "@google/model-viewer": "4.1.0"
+  }
+}

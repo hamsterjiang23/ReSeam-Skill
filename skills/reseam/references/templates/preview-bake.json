@@ -1,0 +1,11 @@
+{
+  "stage": "bake",
+  "preparation": "/absolute/path/to/preparation.json",
+  "target_review": {
+    "target_hash": "REPLACE_WITH_TARGET_HASH",
+    "decision": "REPLACE_AFTER_INSPECTION",
+    "reviewer": "REPLACE_WITH_ACTUAL_REVIEWER",
+    "reviewed_cameras": [],
+    "notes": ""
+  }
+}

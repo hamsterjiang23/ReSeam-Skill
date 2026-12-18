@@ -1,0 +1,4 @@
+interface:
+  display_name: "ReSeam"
+  short_description: "Organize UVs and rebake textures for 3D models"
+  default_prompt: "Use $reseam to inspect my 3D model, organize its UVs, and show the verified result."

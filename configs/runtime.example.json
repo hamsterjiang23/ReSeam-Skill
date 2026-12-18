@@ -1,0 +1,15 @@
+{
+  "blender": "C:/Program Files/Blender Foundation/Blender 4.5/blender.exe",
+  "wsl_distro": "Ubuntu-22.04",
+  "optcuts_binary": "C:/UV/OptCuts_bin",
+  "mikk_library": "C:/UV/mikktspace.dll",
+  "foil_binary": "C:/UV/reseam-foil",
+  "foil_regional_binary": "C:/UV/reseam-foil-regional",
+  "partuv_python": "C:/UV/partuv/bin/python",
+  "partuv_config": "C:/UV/PartUV/config/config.yaml",
+  "partfield_checkpoint": "C:/UV/model_objaverse.ckpt",
+  "partfield_sha256": "REPLACE_WITH_VERIFIED_SHA256",
+  "flatten_anything_python": "C:/UV/fam/bin/python",
+  "flatten_anything_root": "C:/UV/FlattenAnything",
+  "flatten_anything_addons": "C:/UV/fam-addons"
+}

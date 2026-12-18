@@ -1,0 +1,25 @@
+{
+  "cases": [
+    {
+      "id": "original",
+      "title": "Original",
+      "status": "Input",
+      "snapshot": "/absolute/path/to/original/snapshot.json",
+      "images": {
+        "basecolor": "/absolute/path/to/original/front.png",
+        "uv": "/absolute/path/to/original/uv.png"
+      }
+    },
+    {
+      "id": "candidate",
+      "title": "Candidate",
+      "status": "REPLACE_WITH_VERIFIED_STATUS",
+      "snapshot": "/absolute/path/to/candidate/snapshot.json",
+      "bake": "/absolute/path/to/candidate/bake.json",
+      "images": {
+        "basecolor": "/absolute/path/to/candidate/front.png",
+        "uv": "/absolute/path/to/candidate/uv.png"
+      }
+    }
+  ]
+}

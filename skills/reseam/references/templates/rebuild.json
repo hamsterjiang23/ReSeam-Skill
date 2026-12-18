@@ -1,0 +1,12 @@
+{
+  "snapshot": "/absolute/path/to/snapshot.json",
+  "state_hash": "REPLACE_WITH_CURRENT_HASH",
+  "parts": [
+    {
+      "id": "REPLACE_WITH_PART_ID",
+      "backend": "blender_minimum_stretch",
+      "initial_uv": "geometry",
+      "seam_edges": []
+    }
+  ]
+}

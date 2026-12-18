@@ -1,0 +1,14 @@
+[package]
+name = "foil-core"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Automatic UV unwrapping for triangle meshes: hidden seams, low stretch and one packed atlas"
+
+[features]
+default = ["parallel"]
+parallel = ["dep:rayon"]
+
+[dependencies]
+rayon = { version = "1.10", optional = true }
+serde = { version = "1.0", features = ["derive"] }
